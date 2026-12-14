@@ -53,13 +53,13 @@
     "helmet": "^8.1.0",
     "ioredis": "^5.9.2",
     "multer": "^2.0.2",
-    "nodemailer": "^8.0.7",
+    "nodemailer": "^10.6.7",
     "passport": "^0.7.0",
     "passport-jwt": "^4.0.1",
     "pdfkit": "^0.18.0",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.1",
-    "sharp": "^0.34.5",
+    "sharp": "^0.35.6",
     "stripe": "^22.1.1"
   },
   "devDependencies": {
